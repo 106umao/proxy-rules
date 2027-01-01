@@ -1,4 +1,4 @@
-# sub — Personal Proxy Rules SSOT (Clash / Mihomo + Sing-box)
+# proxy-rules — Personal Proxy Rules SSOT (Clash / Mihomo + Sing-box)
 
 个人自定义代理分流补充规则仓库，配合权威基础规则集（MetaCubeX / SagerNet `geosite-cn`、`geosite-gfw`、`geosite-noncn`、`geosite-binance`）使用，专门维护**白名单模式下的冷门直连、冷门海外代理、币安域名、Cursor 域名与拦截补充**。
 
@@ -43,14 +43,14 @@ python3 scripts/build.py --check
 ## 远程订阅引用地址（需仓库设为 Public）
 
 - **Clash / Mihomo** (`behavior: classical`, `format: text`):
-  - `https://raw.githubusercontent.com/106umao/sub/main/clash/direct.list`
-  - `https://raw.githubusercontent.com/106umao/sub/main/clash/proxy.list`
-  - `https://raw.githubusercontent.com/106umao/sub/main/clash/binance.list`
-  - `https://raw.githubusercontent.com/106umao/sub/main/clash/cursor.list`
-  - `https://raw.githubusercontent.com/106umao/sub/main/clash/reject.list`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/clash/direct.list`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/clash/proxy.list`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/clash/binance.list`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/clash/cursor.list`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/clash/reject.list`
 - **Sing-box** (`type: remote`, `format: source`):
-  - `https://raw.githubusercontent.com/106umao/sub/main/sing-box/direct.json`
-  - `https://raw.githubusercontent.com/106umao/sub/main/sing-box/proxy.json`
-  - `https://raw.githubusercontent.com/106umao/sub/main/sing-box/binance.json`
-  - `https://raw.githubusercontent.com/106umao/sub/main/sing-box/cursor.json`
-  - `https://raw.githubusercontent.com/106umao/sub/main/sing-box/reject.json`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/sing-box/direct.json`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/sing-box/proxy.json`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/sing-box/binance.json`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/sing-box/cursor.json`
+  - `https://raw.githubusercontent.com/106umao/proxy-rules/main/sing-box/reject.json`
