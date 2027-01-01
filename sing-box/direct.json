@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "abchina.com",
+        "abchina.com.cn",
+        "95599.cn",
+        "cmbchina.com",
+        "95516.com",
+        "unionpay.com",
+        "unionpayintl.com"
+      ]
+    }
+  ]
+}

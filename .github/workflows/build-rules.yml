@@ -1,0 +1,39 @@
+name: Build Proxy Rules
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "scripts/build.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build Clash and Sing-box rule-sets
+        run: |
+          python3 scripts/build.py
+          python3 scripts/build.py --check
+
+      - name: Commit updated rule-sets if changed
+        run: |
+          if [ -n "$(git status --porcelain clash/ sing-box/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add clash/ sing-box/
+            git commit -m "chore(rules): rebuild clash & sing-box rule-sets"
+            git push
+          else
+            echo "No changes to commit."
+          fi

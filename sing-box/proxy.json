@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ifconfig.me",
+        "ipify.org",
+        "ipinfo.io",
+        "ident.me",
+        "icanhazip.com",
+        "antigravity.google",
+        "turns.goog",
+        "dogeord.io"
+      ],
+      "domain": [
+        "jetski-webchannel.googleapis.com",
+        "stun.l.google.com"
+      ]
+    }
+  ]
+}

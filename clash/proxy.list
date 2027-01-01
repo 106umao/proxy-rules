@@ -1,0 +1,11 @@
+# Auto-generated from src/proxy.txt by scripts/build.py — DO NOT EDIT DIRECTLY
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ident.me
+DOMAIN-SUFFIX,icanhazip.com
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,turns.goog
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,stun.l.google.com
+DOMAIN-SUFFIX,dogeord.io

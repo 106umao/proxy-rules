@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "cursor.sh",
+        "cursor.com",
+        "cursor-cdn.com",
+        "cursorapi.com"
+      ]
+    }
+  ]
+}

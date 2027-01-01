@@ -1,0 +1,18 @@
+# 冷门海外代理补充（白名单模式 Final=DIRECT 下的漏网海外站点/工具/API）
+# 在此加一行并推送，GitHub Actions 会自动同步到 clash/proxy.list 与 sing-box/proxy.json
+
+# IP 查询与常用开发工具
+DOMAIN-SUFFIX,ifconfig.me
+DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ipinfo.io
+DOMAIN-SUFFIX,ident.me
+DOMAIN-SUFFIX,icanhazip.com
+
+# Antigravity / Google WebRTC 补充
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,turns.goog
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,stun.l.google.com
+
+# 其他冷门海外 API / 服务
+DOMAIN-SUFFIX,dogeord.io

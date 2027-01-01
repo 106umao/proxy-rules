@@ -1,0 +1,5 @@
+# Cursor IDE 专属分流域名（排除香港节点）
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com

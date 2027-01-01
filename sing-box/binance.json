@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "binance.com",
+        "binance.me",
+        "binance.info",
+        "binance.org",
+        "binance.cloud",
+        "binance.im",
+        "bnbstatic.com",
+        "binancezh.com",
+        "binancezh.co",
+        "binancezh.cc",
+        "binancezh.top",
+        "binancezh.info",
+        "binancezh.pro",
+        "binancezh.sh",
+        "binancezh.biz",
+        "binancezh.net",
+        "binancezh.ink",
+        "binancezh.ac",
+        "binancecnt.com",
+        "saasexch.com",
+        "saasexch.cc",
+        "saasexch.co",
+        "saasexch.io"
+      ]
+    }
+  ]
+}

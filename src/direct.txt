@@ -1,0 +1,11 @@
+# 冷门国内直连补充（白名单模式置前，避免境外 IP 触发国内银行/支付/App 风控）
+# 严禁写入私有服务器 IP 或公司内部域名
+
+# 国内银行 / 支付兜底补充
+DOMAIN-SUFFIX,abchina.com
+DOMAIN-SUFFIX,abchina.com.cn
+DOMAIN-SUFFIX,95599.cn
+DOMAIN-SUFFIX,cmbchina.com
+DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,unionpay.com
+DOMAIN-SUFFIX,unionpayintl.com
