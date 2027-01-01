@@ -14,5 +14,10 @@ DOMAIN-SUFFIX,turns.goog
 DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,stun.l.google.com
 
-# 其他冷门海外 API / 服务
+# 其他冷门海外 API / Web3 服务（白名单防误直连）
 DOMAIN-SUFFIX,dogeord.io
+DOMAIN-SUFFIX,ar-io.net
+DOMAIN-SUFFIX,okx.com
+DOMAIN-SUFFIX,okx.cab
+DOMAIN-SUFFIX,okx.ac
+DOMAIN-SUFFIX,okex.com
